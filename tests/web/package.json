@@ -1,0 +1,23 @@
+{
+  "name": "tests-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "wdio run wdio.conf.ts",
+    "test:login": "wdio run wdio.conf.ts --spec tests/login.test.ts",
+    "test:register": "wdio run wdio.conf.ts --spec tests/register.test.ts",
+    "test:dashboard": "wdio run wdio.conf.ts --spec tests/dashboard.test.ts",
+    "test:catalogo": "wdio run wdio.conf.ts --spec tests/catalogo.test.ts",
+    "test:navigation": "wdio run wdio.conf.ts --spec tests/navigation.test.ts"
+  },
+  "devDependencies": {
+    "@wdio/cli": "^9.0.0",
+    "@wdio/local-runner": "^9.0.0",
+    "@wdio/mocha-framework": "^9.0.0",
+    "@wdio/spec-reporter": "^9.0.0",
+    "appium-chromium-driver": "^2.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "~5.5.0",
+    "webdriverio": "^9.0.0"
+  }
+}

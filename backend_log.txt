@@ -1,0 +1,259 @@
+$ ts-node-dev --respawn --transpile-only src/index.ts
+[INFO] 21:23:14 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 6.0.3)
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[Express] Servidor corriendo en http://localhost:3000
+[Socket.IO] WebSocket disponible en ws://localhost:3000
+[Socket.IO] Usuario conectado: yeMeAsI7TrLVsDbIAAAC
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+[Socket.IO] Usuario desconectado: yeMeAsI7TrLVsDbIAAAC
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+[Socket.IO] Usuario conectado: r7ODnFecJuG9HQcNAAAF
+[Socket.IO] Usuario desconectado: r7ODnFecJuG9HQcNAAAF
+[Socket.IO] Usuario conectado: 5BHEZmL8pc8VhlLfAAAI
+[Socket.IO] Usuario desconectado: 5BHEZmL8pc8VhlLfAAAI
+[Socket.IO] Usuario conectado: 9G9Gwstm7f_V7GNUAAAL
+[Socket.IO] Usuario desconectado: 9G9Gwstm7f_V7GNUAAAL
+[Socket.IO] Usuario conectado: LYzqNAFePdZiGgF1AAAN
+[Socket.IO] Usuario desconectado: LYzqNAFePdZiGgF1AAAN
+[Socket.IO] Usuario conectado: b5XqC4tugPiJGx1hAAAP
+[Socket.IO] Usuario desconectado: b5XqC4tugPiJGx1hAAAP
+[Socket.IO] Usuario conectado: tYyyv1ZjQatVOTscAAAS
+[Socket.IO] Usuario desconectado: tYyyv1ZjQatVOTscAAAS
+[Socket.IO] Usuario conectado: JLMGFpjZX-H_dntcAAAV
+[Socket.IO] Usuario desconectado: JLMGFpjZX-H_dntcAAAV
+[Socket.IO] Usuario conectado: 2MN6sAPBtPPF8GXGAAAY
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+[Socket.IO] Usuario desconectado: 2MN6sAPBtPPF8GXGAAAY
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+[Socket.IO] Usuario conectado: XP9HesMvaOe3dfe_AAAb
+[Socket.IO] Usuario desconectado: XP9HesMvaOe3dfe_AAAb
+[Socket.IO] Usuario conectado: qJIO1dUYZ-1JqxQaAAAe
+[Socket.IO] Usuario desconectado: qJIO1dUYZ-1JqxQaAAAe
+[Socket.IO] Usuario conectado: l-tWYE1M4B4cV2mkAAAh
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+[Socket.IO] Usuario desconectado: l-tWYE1M4B4cV2mkAAAh
+[Socket.IO] Usuario conectado: sx86hwaivvjTi40rAAAk
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+[Socket.IO] Usuario desconectado: sx86hwaivvjTi40rAAAk
+[Socket.IO] Usuario conectado: JyvD37lPEOdfnO7RAAAn
+[Socket.IO] Usuario desconectado: JyvD37lPEOdfnO7RAAAn
+[Socket.IO] Usuario conectado: AHgxyBZiguUaYP-lAAAq
+[Socket.IO] Usuario desconectado: AHgxyBZiguUaYP-lAAAq
+[Socket.IO] Usuario conectado: lOuN45-USDM0k3ORAAAt
+[Socket.IO] Usuario desconectado: lOuN45-USDM0k3ORAAAt
+[Socket.IO] Usuario conectado: _iibkaaE-ZCBA8_mAAAv
+[Socket.IO] Usuario desconectado: _iibkaaE-ZCBA8_mAAAv
+[Socket.IO] Usuario conectado: ygnUDh1HOl-gKdYhAAAx
+[Socket.IO] Usuario desconectado: ygnUDh1HOl-gKdYhAAAx
+[Socket.IO] Usuario conectado: cjaJY8pyChgHzh1SAAA0
+[Socket.IO] Usuario desconectado: cjaJY8pyChgHzh1SAAA0
+[Socket.IO] Usuario conectado: JI_T0DVGSGhAVc-JAAA3
+[Socket.IO] Usuario desconectado: JI_T0DVGSGhAVc-JAAA3
+[Socket.IO] Usuario conectado: 1TljO03VDplFWA_2AAA6
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:49:39
+
+  46   return res.status(400).json({ error: "Todos los campos son requeridos" });
+  47 }
+  48 
+→ 49 const existe = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at register (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:49:18)
+[Socket.IO] Usuario desconectado: 1TljO03VDplFWA_2AAA6
+[Socket.IO] Usuario conectado: ivu8rZx4UrqJPqToAAA9
+[Socket.IO] Usuario desconectado: ivu8rZx4UrqJPqToAAA9
+[Socket.IO] Usuario conectado: ONXTWci4b8mq7si9AABA
+[Socket.IO] Usuario desconectado: ONXTWci4b8mq7si9AABA
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:40
+
+  10   return res.status(400).json({ error: "Email y contraseña son requeridos" });
+  11 }
+  12 
+→ 13 const usuario = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at login (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:13:19)
+PrismaClientInitializationError: 
+Invalid `prisma.usuario.findUnique()` invocation in
+C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:49:39
+
+  46   return res.status(400).json({ error: "Todos los campos son requeridos" });
+  47 }
+  48 
+→ 49 const existe = await prisma.usuario.findUnique(
+Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at $n.handleRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:7615)
+    at $n.handleAndLogRequestError (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at l (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\node_modules\.pnpm\@prisma+client@5.22.0_prisma@5.22.0\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at register (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\backend\src\controllers\auth.controller.ts:49:18)

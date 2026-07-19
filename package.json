@@ -1,0 +1,27 @@
+{
+  "name": "inventario-qa-prueba",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:backend": "cd backend && pnpm dev",
+    "start:web": "cd frontend && pnpm dev",
+    "start:desktop": "cd inventario_qa_desktop && pnpm dev",
+    "test:web": "cd tests/web && pnpm test",
+    "test:web:login": "cd tests/web && pnpm test:login",
+    "test:web:register": "cd tests/web && pnpm test:register",
+    "test:web:dashboard": "cd tests/web && pnpm test:dashboard",
+    "test:web:catalogo": "cd tests/web && pnpm test:catalogo",
+    "test:web:navigation": "cd tests/web && pnpm test:navigation",
+    "test:desktop": "cd tests/desktop && pnpm test",
+    "test:desktop:login": "cd tests/desktop && pnpm test:login",
+    "test:desktop:register": "cd tests/desktop && pnpm test:register",
+    "test:desktop:dashboard": "cd tests/desktop && pnpm test:dashboard",
+    "test:desktop:catalogo": "cd tests/desktop && pnpm test:catalogo",
+    "test:desktop:navigation": "cd tests/desktop && pnpm test:navigation",
+    "test:all": "pnpm test:web && pnpm test:desktop",
+    "test:web:full": "node scripts/run-tests.js web",
+    "test:desktop:full": "node scripts/run-tests.js desktop",
+    "test:all:full": "node scripts/run-tests.js web && node scripts/run-tests.js desktop"
+  },
+  "devDependencies": {}
+}

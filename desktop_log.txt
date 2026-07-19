@@ -1,0 +1,28 @@
+Lockfile is up to date, resolution step is skipped
+Already up to date
+
+Done in 1.1s using pnpm v11.5.2
+$ concurrently "vite" "electron ."
+[1] C:\Users\ppist\Desktop\WebInventarioQA-Prueba\inventario_qa_desktop\node_modules\.pnpm\electron@37.10.3\node_modules\electron\index.js:17
+[1]     throw new Error('Electron failed to install correctly, please delete node_modules/electron and try installing again');
+[1]     ^
+[1] 
+[1] Error: Electron failed to install correctly, please delete node_modules/electron and try installing again
+[1]     at getElectronPath (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\inventario_qa_desktop\node_modules\.pnpm\electron@37.10.3\node_modules\electron\index.js:17:11)
+[1]     at Object.<anonymous> (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\inventario_qa_desktop\node_modules\.pnpm\electron@37.10.3\node_modules\electron\index.js:21:18)
+[1]     at Module._compile (node:internal/modules/cjs/loader:1830:14)
+[1]     at Object..js (node:internal/modules/cjs/loader:1961:10)
+[1]     at Module.load (node:internal/modules/cjs/loader:1553:32)
+[1]     at Module._load (node:internal/modules/cjs/loader:1355:12)
+[1]     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+[1]     at Module.require (node:internal/modules/cjs/loader:1576:12)
+[1]     at require (node:internal/modules/helpers:153:16)
+[1]     at Object.<anonymous> (C:\Users\ppist\Desktop\WebInventarioQA-Prueba\inventario_qa_desktop\node_modules\.pnpm\electron@37.10.3\node_modules\electron\cli.js:5:18)
+[1] 
+[1] Node.js v24.15.0
+[1] electron . exited with code 1
+[0] 
+[0]   [32m[1mVITE[22m v8.1.5[39m  [2mready in [0m[1m653[22m[2m[0m ms[22m
+[0] 
+[0]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+[0] [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m

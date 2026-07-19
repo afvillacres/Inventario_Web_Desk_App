@@ -1,0 +1,43 @@
+$ ts-node-dev --respawn --transpile-only src/index.ts
+[INFO] 23:59:30 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 6.0.3)
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+[Express] Servidor corriendo en http://localhost:3000
+[Socket.IO] WebSocket disponible en ws://localhost:3000
+[Socket.IO] Usuario conectado: azmTbMPynvSol3XkAAAC
+[Socket.IO] Usuario desconectado: azmTbMPynvSol3XkAAAC
+[Socket.IO] Usuario conectado: 1059n1BB3WtUDp1DAAAF
+[Socket.IO] Usuario desconectado: 1059n1BB3WtUDp1DAAAF
+[Socket.IO] Usuario conectado: 4NH7D3rifBXy77R-AAAI
+[Socket.IO] Usuario desconectado: 4NH7D3rifBXy77R-AAAI
+[Socket.IO] Usuario conectado: 0UC1ajSsinjW3x1nAAAL
+[Socket.IO] Usuario desconectado: 0UC1ajSsinjW3x1nAAAL
+[Socket.IO] Usuario conectado: XskOL1-KoHoGEealAAAO
+[Socket.IO] Usuario desconectado: XskOL1-KoHoGEealAAAO
+[Socket.IO] Usuario conectado: XgbZCcmLT2PMrTNNAAAR
+[Socket.IO] Usuario desconectado: XgbZCcmLT2PMrTNNAAAR
+[Socket.IO] Usuario conectado: nwH3hXS2cR_LTnGwAAAT
+[Socket.IO] Usuario desconectado: nwH3hXS2cR_LTnGwAAAT
+[Socket.IO] Usuario conectado: lo18OW3o15IR-SB3AAAW
+[Socket.IO] Usuario desconectado: lo18OW3o15IR-SB3AAAW
+[Socket.IO] Usuario conectado: YH9ILkfMk0HhRJQ7AAAY
+[Socket.IO] Usuario desconectado: YH9ILkfMk0HhRJQ7AAAY
+[Socket.IO] Usuario conectado: bGn7MWwcdv5Suv4pAAAb
+[Socket.IO] Usuario desconectado: bGn7MWwcdv5Suv4pAAAb
+[Socket.IO] Usuario conectado: MbHotLcedcrDHxjfAAAe
+[Socket.IO] Usuario desconectado: MbHotLcedcrDHxjfAAAe
+[Socket.IO] Usuario conectado: QZ0y2xbdSxrNI74rAAAh
+[Socket.IO] Usuario desconectado: QZ0y2xbdSxrNI74rAAAh
+[Socket.IO] Usuario conectado: RzOzGbddhRshH7ifAAAj
+[Socket.IO] Usuario desconectado: RzOzGbddhRshH7ifAAAj
+[Socket.IO] Usuario conectado: GQBNMpfYunwH8wYNAAAl
+[Socket.IO] Usuario desconectado: GQBNMpfYunwH8wYNAAAl
+[Socket.IO] Usuario conectado: BVeKrvuk8HFqs8jxAAAn
+[Socket.IO] Usuario desconectado: BVeKrvuk8HFqs8jxAAAn
+[Socket.IO] Usuario conectado: d3jClGkSMEcQbLndAAAq
+[Socket.IO] Usuario desconectado: d3jClGkSMEcQbLndAAAq
+[Socket.IO] Usuario conectado: r_dfvnkSzhURtA_DAAAt
+[Socket.IO] Usuario desconectado: r_dfvnkSzhURtA_DAAAt
+[Socket.IO] Usuario conectado: 9xpEFRUl6J0VpKLCAAAw
+[Socket.IO] Usuario desconectado: 9xpEFRUl6J0VpKLCAAAw
+[Socket.IO] Usuario conectado: FT51FM0kjbmwlFKpAAAz
+[Socket.IO] Usuario desconectado: FT51FM0kjbmwlFKpAAAz

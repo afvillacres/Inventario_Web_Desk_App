@@ -1,0 +1,11 @@
+$ concurrently "vite" "electron ."
+[1] 
+[0] 
+[0]   [32m[1mVITE[22m v8.1.5[39m  [2mready in [0m[1m410[22m[2m[0m ms[22m
+[0] 
+[0]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+[0] [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[1] (node:20676) electron: Failed to load URL: file:///C:/Users/ppist/Desktop/WebInventarioQA-Prueba/inventario_qa_desktop/dist/index.html with error: ERR_FILE_NOT_FOUND
+[1] (Use `electron --trace-warnings ...` to show where the warning was created)
+[1] electron . exited with code 0
+[0] vite exited with code 3221225786
